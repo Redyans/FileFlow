@@ -1,0 +1,10 @@
+* text=auto
+*.rs text eol=lf
+*.toml text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+Cargo.lock text eol=lf
+# 发布脚本按原始字节核对上游许可。
+tools/rclone/LICENSE.txt -text
+*.ico binary
+*.png binary

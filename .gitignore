@@ -1,0 +1,34 @@
+# 构建、发布与本地验证输出
+/target/
+/dist/
+/tmp.html
+*.exe
+*.pdb
+*.zip
+/tools/rclone/*/
+
+# 用户任务、连接、缓存和同步数据
+data/
+logs/
+rclone-cache/
+.FileFlowTrash/
+.FileFlowParts/
+*.dpapi
+remotes.conf
+settings.json
+settings.*.invalid.json
+pairs-*.json
+instance.lock
+*.log
+*.jsonl
+.env
+.env.*
+
+# 本机编辑器和系统文件
+.vs/
+.idea/
+.vscode/
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
